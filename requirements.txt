@@ -1,0 +1,9 @@
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+arviz==0.18.0
+pymc==5.10.4
+statsmodels==0.14.2
+scipy==1.13.1
+flask==3.0.0
+flask-cors==4.0.0
